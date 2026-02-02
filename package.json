@@ -1,15 +1,16 @@
 {
-  "name": "my-app",
-  "private": true,
-  "type": "module",
-  "scripts": {
-  "dev": "bun run index.ts"
-  },
-  "workspaces": [
-    "packages/*"
-  ],
-  
-  "devDependencies": {
-    "concurrently": "^9.2.1"
-  }
+   "name": "my-app",
+   "private": true,
+   "type": "module",
+   "scripts": {
+      "dev": "bun run index.ts",
+      "format": "prettier --write ."
+   },
+   "workspaces": [
+      "packages/*"
+   ],
+   "devDependencies": {
+      "concurrently": "^9.2.1",
+      "prettier": "^3.8.1"
+   }
 }
