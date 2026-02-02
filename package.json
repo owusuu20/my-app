@@ -2,11 +2,14 @@
   "name": "my-app",
   "private": true,
   "type": "module",
+  "scripts": {
+  "dev": "bun run index.ts"
+  },
   "workspaces": [
     "packages/*"
   ],
-  "scripts": {
-    "server": "bun --cwd packages/server start",
-    "dev-server": "bun --cwd packages/server run dev"
+  
+  "devDependencies": {
+    "concurrently": "^9.2.1"
   }
 }
